@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T15:08:19Z",
+  "last_updated": "2026-11-30T18:28:09Z",
   "snapshots": [
     {
       "date": "2026-02-22",
@@ -57976,6 +57976,200 @@
           "name": "Qwen/Qwen3-0.6B",
           "downloads": 13124009,
           "likes": 1950
+        }
+      ],
+      "stackoverflow": {
+        "openai-api": {
+          "count": 2537
+        },
+        "chatgpt-api": {
+          "count": 499
+        },
+        "google-gemini": {
+          "count": 380
+        },
+        "langchain": {
+          "count": 1972
+        },
+        "huggingface": {
+          "count": 900
+        }
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "pypi": {
+        "anthropic": {
+          "last_day": 4457080,
+          "last_week": 47939329,
+          "last_month": 208416340
+        },
+        "mistralai": {
+          "last_day": 237261,
+          "last_week": 3185888,
+          "last_month": 13567927
+        },
+        "ollama": {
+          "last_day": 258575,
+          "last_week": 2543851,
+          "last_month": 12188647
+        },
+        "replicate": {
+          "last_day": 34479,
+          "last_week": 325888,
+          "last_month": 1397503
+        }
+      },
+      "github": {
+        "openai/openai-python": {
+          "stars": 32284,
+          "forks": 5770,
+          "issues": 103,
+          "updated_at": "2026-11-30T17:31:00Z"
+        },
+        "anthropics/anthropic-sdk-python": {
+          "stars": 4126,
+          "forks": 923,
+          "issues": 257,
+          "updated_at": "2026-11-30T16:49:30Z"
+        },
+        "google-gemini/generative-ai-python": {
+          "stars": 2332,
+          "forks": 528,
+          "issues": 94,
+          "updated_at": "2026-11-30T06:11:23Z"
+        },
+        "mistralai/client-python": {
+          "stars": 783,
+          "forks": 209,
+          "issues": 13,
+          "updated_at": "2026-11-30T14:45:46Z"
+        },
+        "ollama/ollama": {
+          "stars": 188634,
+          "forks": 19301,
+          "issues": 4868,
+          "updated_at": "2026-11-30T18:20:58Z"
+        },
+        "huggingface/transformers": {
+          "stars": 169434,
+          "forks": 35344,
+          "issues": 1233,
+          "updated_at": "2026-11-30T18:09:44Z"
+        },
+        "langchain-ai/langchain": {
+          "stars": 150193,
+          "forks": 25215,
+          "issues": 795,
+          "updated_at": "2026-11-30T18:11:40Z"
+        },
+        "BerriAI/litellm": {
+          "stars": 64186,
+          "forks": 13690,
+          "issues": 5641,
+          "updated_at": "2026-11-30T18:25:34Z"
+        }
+      },
+      "huggingface_top_models": [
+        {
+          "name": "sentence-transformers/all-MiniLM-L6-v2",
+          "downloads": 158921445,
+          "likes": 6230
+        },
+        {
+          "name": "argmaxinc/whisperkit-coreml",
+          "downloads": 107696962,
+          "likes": 280
+        },
+        {
+          "name": "autogluon/chronos-2",
+          "downloads": 72600589,
+          "likes": 106
+        },
+        {
+          "name": "cross-encoder/ms-marco-MiniLM-L6-v2",
+          "downloads": 52441470,
+          "likes": 463
+        },
+        {
+          "name": "BAAI/bge-small-en-v1.5",
+          "downloads": 42139523,
+          "likes": 690
+        },
+        {
+          "name": "BAAI/bge-m3",
+          "downloads": 37143960,
+          "likes": 4050
+        },
+        {
+          "name": "Comfy-Org/MiniMax-H3",
+          "downloads": 33366602,
+          "likes": 2915
+        },
+        {
+          "name": "google-bert/bert-base-uncased",
+          "downloads": 32238418,
+          "likes": 3096
+        },
+        {
+          "name": "openai-community/gpt2",
+          "downloads": 30186258,
+          "likes": 4381
+        },
+        {
+          "name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+          "downloads": 24449390,
+          "likes": 1521
+        },
+        {
+          "name": "microsoft/Florence-2-base",
+          "downloads": 23042320,
+          "likes": 447
+        },
+        {
+          "name": "sentence-transformers/all-mpnet-base-v2",
+          "downloads": 17829341,
+          "likes": 1412
+        },
+        {
+          "name": "openai/clip-vit-base-patch32",
+          "downloads": 16381815,
+          "likes": 1294
+        },
+        {
+          "name": "google-t5/t5-small",
+          "downloads": 15971425,
+          "likes": 709
+        },
+        {
+          "name": "jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
+          "downloads": 15534681,
+          "likes": 121
+        },
+        {
+          "name": "BAAI/bge-large-en-v1.5",
+          "downloads": 15513274,
+          "likes": 788
+        },
+        {
+          "name": "Qwen/Qwen3-4B-Instruct-2507",
+          "downloads": 14685959,
+          "likes": 1079
+        },
+        {
+          "name": "BAAI/bge-reranker-v2-m3",
+          "downloads": 14322062,
+          "likes": 1327
+        },
+        {
+          "name": "hexgrad/Kokoro-82M",
+          "downloads": 13923459,
+          "likes": 7584
+        },
+        {
+          "name": "Qwen/Qwen3-14B",
+          "downloads": 13342504,
+          "likes": 561
         }
       ],
       "stackoverflow": {
