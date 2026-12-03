@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T01:20:03Z",
+  "last_updated": "2026-12-03T06:20:27Z",
   "snapshots": [
     {
       "date": "2026-02-22",
@@ -58364,6 +58364,230 @@
           "name": "Qwen/Qwen3-14B",
           "downloads": 13356073,
           "likes": 563
+        }
+      ],
+      "stackoverflow": {
+        "openai-api": {
+          "count": 2537
+        },
+        "chatgpt-api": {
+          "count": 499
+        },
+        "google-gemini": {
+          "count": 380
+        },
+        "langchain": {
+          "count": 1972
+        },
+        "huggingface": {
+          "count": 900
+        }
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "pypi": {
+        "openai": {
+          "last_day": 16625032,
+          "last_week": 91177867,
+          "last_month": 396740854
+        },
+        "anthropic": {
+          "last_day": 8991297,
+          "last_week": 47941062,
+          "last_month": 217069173
+        },
+        "google-generativeai": {
+          "last_day": 291084,
+          "last_week": 1611541,
+          "last_month": 7835568
+        },
+        "mistralai": {
+          "last_day": 568619,
+          "last_week": 3158847,
+          "last_month": 14388735
+        },
+        "cohere": {
+          "last_day": 481506,
+          "last_week": 2394356,
+          "last_month": 11261672
+        },
+        "groq": {
+          "last_day": 591792,
+          "last_week": 3181749,
+          "last_month": 15970944
+        },
+        "ollama": {
+          "last_day": 474257,
+          "last_week": 2639294,
+          "last_month": 12438641
+        },
+        "huggingface-hub": {
+          "last_day": 12798462,
+          "last_week": 73399337,
+          "last_month": 307665792
+        },
+        "replicate": {
+          "last_day": 77322,
+          "last_week": 367395,
+          "last_month": 1492690
+        },
+        "together": {
+          "last_day": 84152,
+          "last_week": 388881,
+          "last_month": 1874736
+        }
+      },
+      "github": {
+        "openai/openai-python": {
+          "stars": 32303,
+          "forks": 5778,
+          "issues": 49,
+          "updated_at": "2026-12-03T03:56:51Z"
+        },
+        "anthropics/anthropic-sdk-python": {
+          "stars": 4136,
+          "forks": 933,
+          "issues": 277,
+          "updated_at": "2026-12-03T06:10:58Z"
+        },
+        "google-gemini/generative-ai-python": {
+          "stars": 2333,
+          "forks": 528,
+          "issues": 94,
+          "updated_at": "2026-12-03T04:51:40Z"
+        },
+        "mistralai/client-python": {
+          "stars": 784,
+          "forks": 210,
+          "issues": 12,
+          "updated_at": "2026-12-02T19:10:20Z"
+        },
+        "ollama/ollama": {
+          "stars": 188932,
+          "forks": 19350,
+          "issues": 4918,
+          "updated_at": "2026-12-03T06:18:37Z"
+        },
+        "huggingface/transformers": {
+          "stars": 169556,
+          "forks": 35382,
+          "issues": 1248,
+          "updated_at": "2026-12-03T04:58:05Z"
+        },
+        "langchain-ai/langchain": {
+          "stars": 150324,
+          "forks": 25225,
+          "issues": 809,
+          "updated_at": "2026-12-03T06:10:56Z"
+        },
+        "BerriAI/litellm": {
+          "stars": 64376,
+          "forks": 13760,
+          "issues": 5798,
+          "updated_at": "2026-12-03T06:16:06Z"
+        }
+      },
+      "huggingface_top_models": [
+        {
+          "name": "sentence-transformers/all-MiniLM-L6-v2",
+          "downloads": 157593014,
+          "likes": 5852
+        },
+        {
+          "name": "argmaxinc/whisperkit-coreml",
+          "downloads": 106598553,
+          "likes": 217
+        },
+        {
+          "name": "autogluon/chronos-2",
+          "downloads": 80600215,
+          "likes": 38
+        },
+        {
+          "name": "cross-encoder/ms-marco-MiniLM-L6-v2",
+          "downloads": 51953043,
+          "likes": 327
+        },
+        {
+          "name": "BAAI/bge-small-en-v1.5",
+          "downloads": 41868153,
+          "likes": 573
+        },
+        {
+          "name": "BAAI/bge-m3",
+          "downloads": 37765038,
+          "likes": 3653
+        },
+        {
+          "name": "google-bert/bert-base-uncased",
+          "downloads": 32287002,
+          "likes": 2838
+        },
+        {
+          "name": "Comfy-Org/MiniMax-H3",
+          "downloads": 32232963,
+          "likes": 2705
+        },
+        {
+          "name": "openai-community/gpt2",
+          "downloads": 30598102,
+          "likes": 3773
+        },
+        {
+          "name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+          "downloads": 24252697,
+          "likes": 1398
+        },
+        {
+          "name": "microsoft/Florence-2-base",
+          "downloads": 21904186,
+          "likes": 420
+        },
+        {
+          "name": "sentence-transformers/all-mpnet-base-v2",
+          "downloads": 17719348,
+          "likes": 1321
+        },
+        {
+          "name": "Qwen/Qwen3-4B-Instruct-2507",
+          "downloads": 16901693,
+          "likes": 1055
+        },
+        {
+          "name": "openai/clip-vit-base-patch32",
+          "downloads": 16470383,
+          "likes": 1053
+        },
+        {
+          "name": "google-t5/t5-small",
+          "downloads": 15853243,
+          "likes": 630
+        },
+        {
+          "name": "jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
+          "downloads": 15652670,
+          "likes": 66
+        },
+        {
+          "name": "BAAI/bge-large-en-v1.5",
+          "downloads": 15390873,
+          "likes": 698
+        },
+        {
+          "name": "BAAI/bge-reranker-v2-m3",
+          "downloads": 14217134,
+          "likes": 1230
+        },
+        {
+          "name": "hexgrad/Kokoro-82M",
+          "downloads": 13930626,
+          "likes": 7393
+        },
+        {
+          "name": "Qwen/Qwen3-14B",
+          "downloads": 13292108,
+          "likes": 548
         }
       ],
       "stackoverflow": {
