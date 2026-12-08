@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T18:33:32Z",
+  "last_updated": "2026-12-08T17:43:29Z",
   "snapshots": [
     {
       "date": "2026-02-22",
@@ -59483,6 +59483,210 @@
         {
           "name": "hexgrad/Kokoro-82M",
           "downloads": 13733951,
+          "likes": 7437
+        }
+      ],
+      "stackoverflow": {
+        "openai-api": {
+          "count": 2538
+        },
+        "chatgpt-api": {
+          "count": 499
+        },
+        "google-gemini": {
+          "count": 381
+        },
+        "langchain": {
+          "count": 1972
+        },
+        "huggingface": {
+          "count": 900
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "pypi": {
+        "mistralai": {
+          "last_day": 530121,
+          "last_week": 3280854,
+          "last_month": 13593664
+        },
+        "groq": {
+          "last_day": 548077,
+          "last_week": 3645022,
+          "last_month": 15228836
+        },
+        "ollama": {
+          "last_day": 488638,
+          "last_week": 3070323,
+          "last_month": 12124762
+        },
+        "huggingface-hub": {
+          "last_day": 11316220,
+          "last_week": 78370902,
+          "last_month": 307925467
+        },
+        "replicate": {
+          "last_day": 63516,
+          "last_week": 424735,
+          "last_month": 1486066
+        },
+        "together": {
+          "last_day": 68870,
+          "last_week": 443359,
+          "last_month": 1802883
+        }
+      },
+      "github": {
+        "openai/openai-python": {
+          "stars": 32325,
+          "forks": 5797,
+          "issues": 49,
+          "updated_at": "2026-12-08T15:39:02Z"
+        },
+        "anthropics/anthropic-sdk-python": {
+          "stars": 4149,
+          "forks": 944,
+          "issues": 295,
+          "updated_at": "2026-12-08T01:16:11Z"
+        },
+        "google-gemini/generative-ai-python": {
+          "stars": 2334,
+          "forks": 528,
+          "issues": 94,
+          "updated_at": "2026-12-06T20:24:35Z"
+        },
+        "mistralai/client-python": {
+          "stars": 785,
+          "forks": 211,
+          "issues": 11,
+          "updated_at": "2026-12-07T11:40:40Z"
+        },
+        "ollama/ollama": {
+          "stars": 189605,
+          "forks": 19475,
+          "issues": 5018,
+          "updated_at": "2026-12-08T17:36:51Z"
+        },
+        "huggingface/transformers": {
+          "stars": 169752,
+          "forks": 35435,
+          "issues": 1268,
+          "updated_at": "2026-12-08T17:34:27Z"
+        },
+        "langchain-ai/langchain": {
+          "stars": 150531,
+          "forks": 25253,
+          "issues": 825,
+          "updated_at": "2026-12-08T17:13:55Z"
+        },
+        "BerriAI/litellm": {
+          "stars": 64747,
+          "forks": 13899,
+          "issues": 6148,
+          "updated_at": "2026-12-08T17:24:54Z"
+        }
+      },
+      "huggingface_top_models": [
+        {
+          "name": "sentence-transformers/all-MiniLM-L6-v2",
+          "downloads": 151613019,
+          "likes": 5882
+        },
+        {
+          "name": "argmaxinc/whisperkit-coreml",
+          "downloads": 104473575,
+          "likes": 220
+        },
+        {
+          "name": "autogluon/chronos-2",
+          "downloads": 103075739,
+          "likes": 43
+        },
+        {
+          "name": "cross-encoder/ms-marco-MiniLM-L6-v2",
+          "downloads": 50504474,
+          "likes": 330
+        },
+        {
+          "name": "BAAI/bge-small-en-v1.5",
+          "downloads": 40066706,
+          "likes": 580
+        },
+        {
+          "name": "BAAI/bge-m3",
+          "downloads": 37661310,
+          "likes": 3670
+        },
+        {
+          "name": "Comfy-Org/MiniMax-H3",
+          "downloads": 33521291,
+          "likes": 2784
+        },
+        {
+          "name": "openai-community/gpt2",
+          "downloads": 31503964,
+          "likes": 3791
+        },
+        {
+          "name": "google-bert/bert-base-uncased",
+          "downloads": 30780048,
+          "likes": 2839
+        },
+        {
+          "name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+          "downloads": 23412367,
+          "likes": 1401
+        },
+        {
+          "name": "microsoft/Florence-2-base",
+          "downloads": 18326858,
+          "likes": 421
+        },
+        {
+          "name": "sentence-transformers/all-mpnet-base-v2",
+          "downloads": 17383049,
+          "likes": 1324
+        },
+        {
+          "name": "Qwen/Qwen3-4B-Instruct-2507",
+          "downloads": 17122867,
+          "likes": 1066
+        },
+        {
+          "name": "unsloth/Qwen4-35B-A3B-GGUF",
+          "downloads": 17046819,
+          "likes": 2621
+        },
+        {
+          "name": "openai/clip-vit-base-patch32",
+          "downloads": 16032087,
+          "likes": 1056
+        },
+        {
+          "name": "jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
+          "downloads": 16015869,
+          "likes": 66
+        },
+        {
+          "name": "BAAI/bge-large-en-v1.5",
+          "downloads": 15624312,
+          "likes": 698
+        },
+        {
+          "name": "google-t5/t5-small",
+          "downloads": 15217531,
+          "likes": 631
+        },
+        {
+          "name": "deepseek-ai/DeepSeek-V3.2",
+          "downloads": 14314978,
+          "likes": 1524
+        },
+        {
+          "name": "hexgrad/Kokoro-82M",
+          "downloads": 13691867,
           "likes": 7437
         }
       ],
