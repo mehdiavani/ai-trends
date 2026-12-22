@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T14:21:21Z",
+  "last_updated": "2026-12-22T13:32:56Z",
   "snapshots": [
     {
       "date": "2026-02-22",
@@ -62335,6 +62335,230 @@
         {
           "name": "openai/clip-vit-base-patch32",
           "downloads": 15084845,
+          "likes": 1063
+        }
+      ],
+      "stackoverflow": {
+        "openai-api": {
+          "count": 2537
+        },
+        "chatgpt-api": {
+          "count": 499
+        },
+        "google-gemini": {
+          "count": 379
+        },
+        "langchain": {
+          "count": 1973
+        },
+        "huggingface": {
+          "count": 900
+        }
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "pypi": {
+        "openai": {
+          "last_day": 14833926,
+          "last_week": 97493648,
+          "last_month": 410429917
+        },
+        "anthropic": {
+          "last_day": 7870154,
+          "last_week": 52740226,
+          "last_month": 219305951
+        },
+        "google-generativeai": {
+          "last_day": 261854,
+          "last_week": 1648083,
+          "last_month": 7048031
+        },
+        "mistralai": {
+          "last_day": 522492,
+          "last_week": 3277443,
+          "last_month": 13862660
+        },
+        "cohere": {
+          "last_day": 353953,
+          "last_week": 2414279,
+          "last_month": 10422254
+        },
+        "groq": {
+          "last_day": 480146,
+          "last_week": 3586853,
+          "last_month": 15465391
+        },
+        "ollama": {
+          "last_day": 391392,
+          "last_week": 2983722,
+          "last_month": 12849060
+        },
+        "huggingface-hub": {
+          "last_day": 11370502,
+          "last_week": 79389318,
+          "last_month": 324948057
+        },
+        "replicate": {
+          "last_day": 61262,
+          "last_week": 426959,
+          "last_month": 1702433
+        },
+        "together": {
+          "last_day": 67157,
+          "last_week": 491198,
+          "last_month": 1901271
+        }
+      },
+      "github": {
+        "openai/openai-python": {
+          "stars": 32458,
+          "forks": 5267,
+          "issues": 68,
+          "updated_at": "2026-12-22T12:48:46Z"
+        },
+        "anthropics/anthropic-sdk-python": {
+          "stars": 4210,
+          "forks": 980,
+          "issues": 289,
+          "updated_at": "2026-12-22T10:10:06Z"
+        },
+        "google-gemini/generative-ai-python": {
+          "stars": 2334,
+          "forks": 529,
+          "issues": 94,
+          "updated_at": "2026-12-21T09:59:01Z"
+        },
+        "mistralai/client-python": {
+          "stars": 785,
+          "forks": 211,
+          "issues": 9,
+          "updated_at": "2026-12-18T02:03:29Z"
+        },
+        "ollama/ollama": {
+          "stars": 191045,
+          "forks": 19807,
+          "issues": 5300,
+          "updated_at": "2026-12-22T13:18:54Z"
+        },
+        "huggingface/transformers": {
+          "stars": 170148,
+          "forks": 35579,
+          "issues": 1216,
+          "updated_at": "2026-12-22T13:15:07Z"
+        },
+        "langchain-ai/langchain": {
+          "stars": 151087,
+          "forks": 25383,
+          "issues": 858,
+          "updated_at": "2026-12-22T12:48:01Z"
+        },
+        "BerriAI/litellm": {
+          "stars": 65512,
+          "forks": 14297,
+          "issues": 6562,
+          "updated_at": "2026-12-22T13:25:32Z"
+        }
+      },
+      "huggingface_top_models": [
+        {
+          "name": "sentence-transformers/all-MiniLM-L6-v2",
+          "downloads": 140458515,
+          "likes": 5964
+        },
+        {
+          "name": "autogluon/chronos-2",
+          "downloads": 130989063,
+          "likes": 65
+        },
+        {
+          "name": "argmaxinc/whisperkit-coreml",
+          "downloads": 102765213,
+          "likes": 233
+        },
+        {
+          "name": "cross-encoder/ms-marco-MiniLM-L6-v2",
+          "downloads": 47644536,
+          "likes": 338
+        },
+        {
+          "name": "unsloth/Qwen4-35B-A3B-GGUF",
+          "downloads": 41164875,
+          "likes": 4577
+        },
+        {
+          "name": "BAAI/bge-small-en-v1.5",
+          "downloads": 37447932,
+          "likes": 593
+        },
+        {
+          "name": "Comfy-Org/MiniMax-H3",
+          "downloads": 36910975,
+          "likes": 2859
+        },
+        {
+          "name": "BAAI/bge-m3",
+          "downloads": 30113196,
+          "likes": 3709
+        },
+        {
+          "name": "openai-community/gpt2",
+          "downloads": 28017476,
+          "likes": 3811
+        },
+        {
+          "name": "google-bert/bert-base-uncased",
+          "downloads": 27494041,
+          "likes": 2855
+        },
+        {
+          "name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+          "downloads": 22913125,
+          "likes": 1410
+        },
+        {
+          "name": "Comfy-Org/Wan-2.2",
+          "downloads": 18966828,
+          "likes": 1119
+        },
+        {
+          "name": "Comfy-Org/Z-Image-Turbo",
+          "downloads": 18065597,
+          "likes": 1105
+        },
+        {
+          "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+          "downloads": 17052958,
+          "likes": 4667
+        },
+        {
+          "name": "Alibaba-NLP/gte-multilingual-base",
+          "downloads": 17043435,
+          "likes": 395
+        },
+        {
+          "name": "jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
+          "downloads": 16884492,
+          "likes": 70
+        },
+        {
+          "name": "BAAI/bge-large-en-v1.5",
+          "downloads": 16799567,
+          "likes": 708
+        },
+        {
+          "name": "google-t5/t5-small",
+          "downloads": 15594890,
+          "likes": 636
+        },
+        {
+          "name": "sentence-transformers/all-mpnet-base-v2",
+          "downloads": 15578590,
+          "likes": 1334
+        },
+        {
+          "name": "openai/clip-vit-base-patch32",
+          "downloads": 14963179,
           "likes": 1063
         }
       ],
