@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T13:10:08Z",
+  "last_updated": "2026-12-24T13:18:16Z",
   "snapshots": [
     {
       "date": "2026-02-22",
@@ -62795,6 +62795,230 @@
         },
         "google-gemini": {
           "count": 379
+        },
+        "langchain": {
+          "count": 1973
+        },
+        "huggingface": {
+          "count": 900
+        }
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "pypi": {
+        "openai": {
+          "last_day": 16083078,
+          "last_week": 97501271,
+          "last_month": 417294652
+        },
+        "anthropic": {
+          "last_day": 9190310,
+          "last_week": 53044305,
+          "last_month": 224959057
+        },
+        "google-generativeai": {
+          "last_day": 298664,
+          "last_week": 1722739,
+          "last_month": 7205109
+        },
+        "mistralai": {
+          "last_day": 516178,
+          "last_week": 3158663,
+          "last_month": 14119842
+        },
+        "cohere": {
+          "last_day": 407587,
+          "last_week": 2326044,
+          "last_month": 10539541
+        },
+        "groq": {
+          "last_day": 638899,
+          "last_week": 3548595,
+          "last_month": 15712554
+        },
+        "ollama": {
+          "last_day": 503904,
+          "last_week": 2935426,
+          "last_month": 13098732
+        },
+        "huggingface-hub": {
+          "last_day": 12225894,
+          "last_week": 79560042,
+          "last_month": 329795476
+        },
+        "replicate": {
+          "last_day": 81826,
+          "last_week": 420101,
+          "last_month": 1772015
+        },
+        "together": {
+          "last_day": 64614,
+          "last_week": 423622,
+          "last_month": 1938678
+        }
+      },
+      "github": {
+        "openai/openai-python": {
+          "stars": 32442,
+          "forks": 5236,
+          "issues": 65,
+          "updated_at": "2026-12-24T11:38:14Z"
+        },
+        "anthropics/anthropic-sdk-python": {
+          "stars": 4217,
+          "forks": 978,
+          "issues": 305,
+          "updated_at": "2026-12-24T12:03:32Z"
+        },
+        "google-gemini/generative-ai-python": {
+          "stars": 2333,
+          "forks": 529,
+          "issues": 94,
+          "updated_at": "2026-12-24T01:47:39Z"
+        },
+        "mistralai/client-python": {
+          "stars": 785,
+          "forks": 212,
+          "issues": 7,
+          "updated_at": "2026-12-18T02:03:29Z"
+        },
+        "ollama/ollama": {
+          "stars": 191262,
+          "forks": 19855,
+          "issues": 5345,
+          "updated_at": "2026-12-24T13:02:21Z"
+        },
+        "huggingface/transformers": {
+          "stars": 170199,
+          "forks": 35598,
+          "issues": 1253,
+          "updated_at": "2026-12-24T12:49:40Z"
+        },
+        "langchain-ai/langchain": {
+          "stars": 151142,
+          "forks": 25381,
+          "issues": 873,
+          "updated_at": "2026-12-24T12:56:30Z"
+        },
+        "BerriAI/litellm": {
+          "stars": 65685,
+          "forks": 14366,
+          "issues": 6436,
+          "updated_at": "2026-12-24T13:17:34Z"
+        }
+      },
+      "huggingface_top_models": [
+        {
+          "name": "sentence-transformers/all-MiniLM-L6-v2",
+          "downloads": 137589996,
+          "likes": 5970
+        },
+        {
+          "name": "autogluon/chronos-2",
+          "downloads": 128969406,
+          "likes": 67
+        },
+        {
+          "name": "argmaxinc/whisperkit-coreml",
+          "downloads": 102602733,
+          "likes": 233
+        },
+        {
+          "name": "cross-encoder/ms-marco-MiniLM-L6-v2",
+          "downloads": 46734926,
+          "likes": 338
+        },
+        {
+          "name": "unsloth/Qwen4-35B-A3B-GGUF",
+          "downloads": 43338531,
+          "likes": 4742
+        },
+        {
+          "name": "Comfy-Org/MiniMax-H3",
+          "downloads": 37921463,
+          "likes": 2879
+        },
+        {
+          "name": "BAAI/bge-small-en-v1.5",
+          "downloads": 36690300,
+          "likes": 594
+        },
+        {
+          "name": "BAAI/bge-m3",
+          "downloads": 28619734,
+          "likes": 3714
+        },
+        {
+          "name": "google-bert/bert-base-uncased",
+          "downloads": 27762273,
+          "likes": 2855
+        },
+        {
+          "name": "openai-community/gpt2",
+          "downloads": 27135813,
+          "likes": 3811
+        },
+        {
+          "name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+          "downloads": 22830420,
+          "likes": 1408
+        },
+        {
+          "name": "Comfy-Org/Wan-2.2",
+          "downloads": 20301673,
+          "likes": 1124
+        },
+        {
+          "name": "Comfy-Org/Z-Image-Turbo",
+          "downloads": 18948491,
+          "likes": 1108
+        },
+        {
+          "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+          "downloads": 18367321,
+          "likes": 4901
+        },
+        {
+          "name": "Alibaba-NLP/gte-multilingual-base",
+          "downloads": 17040404,
+          "likes": 395
+        },
+        {
+          "name": "jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
+          "downloads": 17005699,
+          "likes": 70
+        },
+        {
+          "name": "google-t5/t5-small",
+          "downloads": 15478677,
+          "likes": 636
+        },
+        {
+          "name": "sentence-transformers/all-mpnet-base-v2",
+          "downloads": 14919543,
+          "likes": 1334
+        },
+        {
+          "name": "openai/clip-vit-base-patch32",
+          "downloads": 14604462,
+          "likes": 1064
+        },
+        {
+          "name": "BAAI/bge-large-en-v1.5",
+          "downloads": 13934466,
+          "likes": 709
+        }
+      ],
+      "stackoverflow": {
+        "openai-api": {
+          "count": 2538
+        },
+        "chatgpt-api": {
+          "count": 499
+        },
+        "google-gemini": {
+          "count": 380
         },
         "langchain": {
           "count": 1973
